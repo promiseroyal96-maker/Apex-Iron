@@ -1,0 +1,6 @@
+{
+  "name": "Apex Iron Gym",
+  "description": "A premium, fully responsive fitness and wellness center website featuring custom class schedules, active BMI calculators, and online membership bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
